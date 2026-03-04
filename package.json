@@ -1,0 +1,13 @@
+{
+  "name": "info2310-class12",
+  "private": true,
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n \"client,server\" -c \"blue.bold,green.bold\" \"npm run dev --workspace=client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
